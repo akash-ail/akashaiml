@@ -1,4 +1,4 @@
-# akashaiml
+![Akash - Aspiring AI/ML Engineer](banner.png)
 <h1 align="center">Hi, I'm Akash 👋</h1>
 <h3 align="center">Aspiring AI/ML Engineer | Fresher</h3>
 
