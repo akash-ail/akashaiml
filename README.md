@@ -1,4 +1,6 @@
 ![Akash - Aspiring AI/ML Engineer](banner.png)
+<p align="center"><img src="profile.jpg" alt="Akash" width="180"></p>
+
 <h1 align="center">Hi, I'm Akash 👋</h1>
 <h3 align="center">Aspiring AI/ML Engineer | Fresher</h3>
 
